@@ -51,7 +51,7 @@ Jednostki są zapisywane w formie ciągu podstawowych jednostek wraz ze znakami 
 Pozwala nam to zapisywać złożone jednostki w taki sposób, że np zapis [kg*m/s/s] oznacza (kg*m)/(s*s). Wszystkie znaki poprzedzone / są w mianowniku a pozostałe w liczniku. 
 
 ## Wykonanie programu
-Tekst zawierający kod do wykonania należy zapisać w pliku sourcecode.txt w katalogu głównym a następnie uruchomić program. Po wykonaniu kodu, na ekranie zostaną wypisane wszystkie zmienne użyte w programie wraz z ich wartościami.
+Tekst zawierający kod do wykonania należy zapisać w pliku .txt a następnie podać nazwę do pliku (plus ewentualną ścieżkę) jako argument wykonania programu. Po wykonaniu kodu, na ekranie zostaną wypisane wszystkie zmienne użyte w programie wraz z ich wartościami.
 W szczególności dla przykładu kodu podanego powyżej, wynikiem działania programu będzie wypisanie:
 
 `[{acc=0[m/s/s], mass=5[kg], i=0[], force=5[N], time=2[s], vel=10[m/s]}]`
